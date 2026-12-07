@@ -46,4 +46,4 @@ markdown_extensions:
 
 nav:
   - Главная: index.md
-  - Инструкция: инструкция_нейросеть.md
+  - Инструкция: test_ai.md
