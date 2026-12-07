@@ -7,18 +7,18 @@ site_author: "Автор)"
 
 theme:
   name: material
-  logo: https://github.com/shus1x/shus1x/blob/main/images/capybara-minecraft.gif
+  logo: 
   favicon:
   palette:
     - scheme: default
-      primary: indigo
-      accent: indigo
+      primary: teal
+      accent: green
       toggle:
         icon: material/brightness-7
         name: "Переключить на тёмную тему"
     - scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: teal
+      accent: green
       toggle:
         icon: material/brightness-4
         name: "Переключить на светлую тему"
