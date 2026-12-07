@@ -7,8 +7,8 @@ site_author: "Автор)"
 
 theme:
   name: material
-  logo: 
-  favicon:
+  logo: assets/favicon-32x32.png
+  favicon: assets/favicon-32x32.png
   palette:
     - scheme: default
       primary: teal
