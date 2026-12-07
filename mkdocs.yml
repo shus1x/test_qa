@@ -1,4 +1,6 @@
 site_name: "Инструкция для новичка: как общаться с нейросетью"
+site_url: "https://shus1x.github.io/test_qa/"
+use_directory_urls: true
 site_description: "Промпт-инжиниринг простыми словами — руководство для начала работы с ИИ"
 site_author: "Автор)"
 
