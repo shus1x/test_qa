@@ -1,6 +1,6 @@
-site_name: Инструкция для новичка: как общаться с нейросетью
-site_description: Промпт-инжиниринг простыми словами — руководство для начала работы с ИИ
-site_author: Автор инструкции
+site_name: "Инструкция для новичка: как общаться с нейросетью"
+site_description: "Промпт-инжиниринг простыми словами — руководство для начала работы с ИИ"
+site_author: "Автор инструкции"
 
 theme:
   name: material
@@ -10,13 +10,13 @@ theme:
       accent: indigo
       toggle:
         icon: material/brightness-7
-        name: Переключить на тёмную тему
+        name: "Переключить на тёмную тему"
     - scheme: slate
       primary: indigo
       accent: indigo
       toggle:
         icon: material/brightness-4
-        name: Переключить на светлую тему
+        name: "Переключить на светлую тему"
   features:
     - navigation.tabs
     - navigation.sections
@@ -27,8 +27,8 @@ theme:
     - content.code.annotate
     - content.tabs.link
 
-repo_url: https://github.com/shus1x/test_qa
-repo_name: GitHub
+repo_url: "https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПОЗИТОРИЙ"
+repo_name: "GitHub"
 
 markdown_extensions:
   - admonition
@@ -43,4 +43,4 @@ markdown_extensions:
 
 nav:
   - Главная: index.md
-  - Инструкция: инструкция_нейросiteit.md
+  - Инструкция: инструкция_нейросеть.md
