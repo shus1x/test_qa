@@ -1,0 +1,46 @@
+site_name: Инструкция для новичка: как общаться с нейросетью
+site_description: Промпт-инжиниринг простыми словами — руководство для начала работы с ИИ
+site_author: Автор инструкции
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Переключить на тёмную тему
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Переключить на светлую тему
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.annotate
+    - content.tabs.link
+
+repo_url: https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПОЗИТОРИЙ
+repo_name: GitHub
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - Главная: index.md
+  - Инструкция: инструкция_нейросiteit.md
