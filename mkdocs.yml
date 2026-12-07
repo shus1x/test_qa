@@ -27,7 +27,7 @@ theme:
     - content.code.annotate
     - content.tabs.link
 
-repo_url: https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПОЗИТОРИЙ
+repo_url: https://github.com/shus1x/test_qa
 repo_name: GitHub
 
 markdown_extensions:
