@@ -7,6 +7,8 @@ site_author: "Автор)"
 
 theme:
   name: material
+  logo: https://github.com/shus1x/shus1x/blob/main/images/capybara-minecraft.gif
+  favicon:
   palette:
     - scheme: default
       primary: indigo
